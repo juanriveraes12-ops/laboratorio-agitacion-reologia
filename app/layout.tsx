@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import "./globals.css";
 
-const title = "Laboratorio virtual | Potencia de agitación y reología";
+const title = "Estimador gráfico NRe–Np para agitadores";
 const description =
-  "Laboratorio interactivo para calcular Reynolds, número de potencia, potencia específica y explorar el comportamiento reológico en tanques agitados.";
+  "Herramienta interactiva de alta precisión para leer y comparar curvas del número de Reynolds y el número de potencia de distintos agitadores.";
 
 export async function generateMetadata(): Promise<Metadata> {
   const requestHeaders = await headers();

@@ -1,20 +1,18 @@
-# Laboratorio virtual de agitación y reología
+# Estimador gráfico NRe–Np para agitadores
 
-Aplicación web educativa para analizar la potencia de agitación y el comportamiento reológico en tanques agitados.
+Aplicación web educativa para leer y comparar con precisión curvas del número de Reynolds y el número de potencia de distintos agitadores.
 
 ## Sitio web
 
-**[Abrir el laboratorio en GitHub Pages](https://juanriveraes12-ops.github.io/laboratorio-agitacion-reologia/)**
+**[Abrir el estimador en GitHub Pages](https://juanriveraes12-ops.github.io/laboratorio-agitacion-reologia/)**
 
 ## Funcionalidades
 
-- Cálculo del número de Reynolds, número de potencia, potencia y potencia específica.
-- Modelos para fluidos newtonianos y seudoplásticos.
-- Curvas interactivas de número de potencia frente a Reynolds.
-- Comparación de escenarios de operación.
-- Gráficos recalculados con los parámetros seleccionados.
-- Animación conceptual de cizalla, viscosidad aparente y trazadores.
-- Fundamentos, ecuaciones, constantes y fuentes bibliográficas.
+- Selección de figuras y curvas para distintos tipos de agitador.
+- Lectura interactiva de NRe y Np sobre ejes logarítmicos.
+- Cursores y guías de precisión para centrar la lectura.
+- Visualización nítida de las curvas bibliográficas.
+- Definiciones y orientación didáctica integradas.
 
 ## Uso local
 
@@ -29,4 +27,4 @@ Se requiere Node.js 22.13 o posterior.
 
 ## Aviso
 
-La animación es una representación didáctica y no sustituye una simulación CFD ni la validación experimental del sistema.
+La lectura gráfica es una herramienta didáctica y debe validarse frente a las fuentes bibliográficas y la geometría real del sistema.

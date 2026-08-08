@@ -4,7 +4,7 @@ export default function Home() {
       <iframe
         className="laboratory-frame"
         src="/laboratorio.html"
-        title="Laboratorio virtual de potencia de agitación y reología"
+        title="Estimador gráfico de curvas NRe–Np para agitadores"
         allow="fullscreen"
       />
       <noscript>
